@@ -3,79 +3,135 @@
   "configurations": [
     {
       "type": "node",
-      "name": "yudao admin antdv-next dev",
+      "name": "Vben antdv-next：Chrome 调试",
       "request": "launch",
       "cwd": "${workspaceFolder}",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["run", "dev:antdv-next"],
-      "env": { "NO_COLOR": "1", "BROWSER": "none" },
+      "runtimeArgs": [
+        "run",
+        "dev:antdv-next"
+      ],
+      "env": {
+        "NO_COLOR": "1",
+        "BROWSER": "none"
+      },
       "console": "internalConsole",
       "internalConsoleOptions": "openOnSessionStart",
       "outputCapture": "std",
+      "preLaunchTask": "debug: 清理调试浏览器残留锁",
       "serverReadyAction": {
-        "action": "debugWithChrome",
+        "action": "startDebugging",
         "pattern": "Local:\\s+(https?://\\S+)",
-        "uriFormat": "%s",
-        "webRoot": "${workspaceFolder}/apps/web-antdv-next",
+        "name": "Vben antdv-next：Chrome",
         "killOnServerStop": true
       }
     },
     {
+      "name": "Vben antdv-next：Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5999/",
+      "webRoot": "${workspaceFolder}/apps/web-antdv-next",
+      "userDataDir": "${userHome}/.vscode-debug-browsers/yudao-vben-antdv-next-chrome"
+    },
+    {
       "type": "node",
-      "name": "yudao admin antd dev",
+      "name": "Vben antd：Chrome 调试",
       "request": "launch",
       "cwd": "${workspaceFolder}",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["run", "dev:antd"],
-      "env": { "NO_COLOR": "1", "BROWSER": "none" },
+      "runtimeArgs": [
+        "run",
+        "dev:antd"
+      ],
+      "env": {
+        "NO_COLOR": "1",
+        "BROWSER": "none"
+      },
       "console": "internalConsole",
       "internalConsoleOptions": "openOnSessionStart",
       "outputCapture": "std",
+      "preLaunchTask": "debug: 清理调试浏览器残留锁",
       "serverReadyAction": {
-        "action": "debugWithChrome",
+        "action": "startDebugging",
         "pattern": "Local:\\s+(https?://\\S+)",
-        "uriFormat": "%s",
-        "webRoot": "${workspaceFolder}/apps/web-antd",
+        "name": "Vben antd：Chrome",
         "killOnServerStop": true
       }
     },
     {
+      "name": "Vben antd：Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5666/",
+      "webRoot": "${workspaceFolder}/apps/web-antd",
+      "userDataDir": "${userHome}/.vscode-debug-browsers/yudao-vben-antd-chrome"
+    },
+    {
       "type": "node",
-      "name": "yudao admin ele dev",
+      "name": "Vben ele：Chrome 调试",
       "request": "launch",
       "cwd": "${workspaceFolder}",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["run", "dev:ele"],
-      "env": { "NO_COLOR": "1", "BROWSER": "none" },
+      "runtimeArgs": [
+        "run",
+        "dev:ele"
+      ],
+      "env": {
+        "NO_COLOR": "1",
+        "BROWSER": "none"
+      },
       "console": "internalConsole",
       "internalConsoleOptions": "openOnSessionStart",
       "outputCapture": "std",
+      "preLaunchTask": "debug: 清理调试浏览器残留锁",
       "serverReadyAction": {
-        "action": "debugWithChrome",
+        "action": "startDebugging",
         "pattern": "Local:\\s+(https?://\\S+)",
-        "uriFormat": "%s",
-        "webRoot": "${workspaceFolder}/apps/web-ele",
+        "name": "Vben ele：Chrome",
         "killOnServerStop": true
       }
     },
     {
+      "name": "Vben ele：Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5777/",
+      "webRoot": "${workspaceFolder}/apps/web-ele",
+      "userDataDir": "${userHome}/.vscode-debug-browsers/yudao-vben-ele-chrome"
+    },
+    {
       "type": "node",
-      "name": "yudao admin naive dev",
+      "name": "Vben naive：Chrome 调试",
       "request": "launch",
       "cwd": "${workspaceFolder}",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["run", "dev:naive"],
-      "env": { "NO_COLOR": "1", "BROWSER": "none" },
+      "runtimeArgs": [
+        "run",
+        "dev:naive"
+      ],
+      "env": {
+        "NO_COLOR": "1",
+        "BROWSER": "none"
+      },
       "console": "internalConsole",
       "internalConsoleOptions": "openOnSessionStart",
       "outputCapture": "std",
+      "preLaunchTask": "debug: 清理调试浏览器残留锁",
       "serverReadyAction": {
-        "action": "debugWithChrome",
+        "action": "startDebugging",
         "pattern": "Local:\\s+(https?://\\S+)",
-        "uriFormat": "%s",
-        "webRoot": "${workspaceFolder}/apps/web-naive",
+        "name": "Vben naive：Chrome",
         "killOnServerStop": true
       }
+    },
+    {
+      "name": "Vben naive：Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5888/",
+      "webRoot": "${workspaceFolder}/apps/web-naive",
+      "userDataDir": "${userHome}/.vscode-debug-browsers/yudao-vben-naive-chrome"
     }
   ]
 }
